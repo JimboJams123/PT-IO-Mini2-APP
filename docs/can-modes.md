@@ -1,6 +1,6 @@
 # PT Motorsport Mini2 and DTM2: CAN mode guide
 
-This guide covers [Mini2 firmware 0.1.3](https://github.com/ptmotorsport/PT-IO-Mini2/releases/tag/0.1.3) and [DTM2 firmware 0.1.1](https://github.com/ptmotorsport/PT-IO-Mini2/releases/tag/v0.1.1-dtm2), configured with the [Windows app v0.1.1](https://github.com/ptmotorsport/PT-IO-Mini2-APP/releases/tag/v0.1.1). Mini2 0.1.2 and DTM2 0.1.0 do not have keypad modes or the updated PWM range. Always flash firmware made for your board.
+This guide covers [Mini2 firmware 0.1.3](https://github.com/ptmotorsport/PT-IO-Mini2/releases/tag/0.1.3) and [DTM2 firmware 0.1.2](https://github.com/ptmotorsport/PT-IO-Mini2/releases/tag/v0.1.2-dtm2), configured with the [Windows app v0.1.1](https://github.com/ptmotorsport/PT-IO-Mini2-APP/releases/tag/v0.1.1). Mini2 0.1.2 and DTM2 0.1.0 do not have keypad modes or the updated PWM range. Always flash firmware made for your board.
 
 ## Choosing a mode
 
@@ -75,7 +75,7 @@ Each box reports four 0–5 V analogue readings, plus state, duty and pulse peri
 
 ## Haltech IO16 — Modes 4 and 5
 
-With **Mini2 0.1.2 or later** or **DTM2 0.1.1 or later**, select **IO16 Box A** (mode 4) or **IO16 Box B** (mode 5) in Haltech NSP. Set the bus to **1 Mbit/s**. The expander sends AVI1–8 voltage and switch bits (AVI7–8 are dash-only in the Haltech protocol). On DTM2, AVI5–8 read the voltage on DI1–4. DI1–4 appear as SPI1–4 with state, frequency and duty; SPI voltage is reported as 0 or 5 V based on digital state, not measured. Mini2 DI5–8 and DPO7–8 are not mapped; DTM2 has no DPO5/6.
+Use firmware **0.1.2 or later for your board** for the updated IO16 protocol. Select **IO16 Box A** (mode 4) or **IO16 Box B** (mode 5) in Haltech NSP. Set the bus to **1 Mbit/s**. The expander sends AVI1–8 voltage and switch bits (AVI7–8 are dash-only in the Haltech protocol). On DTM2, AVI5–8 read the voltage on DI1–4. DI1–4 appear as SPI1–4 with state, frequency and duty; SPI voltage is reported as 0 or 5 V based on digital state, not measured. Mini2 DI5–8 and DPO7–8 are not mapped; DTM2 has no DPO5/6.
 
 | Updated IO16 | Box A | Box B | Data |
 | --- | --- | --- | --- |
